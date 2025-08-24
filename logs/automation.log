@@ -1,0 +1,130 @@
+2025-08-17 18:35:47 [main] INFO com.ui.listeners.TestListener Test Suite Started 
+2025-08-17 18:35:49 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:35:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:35:58 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:35:59 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:35:59 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text yuviyuvi338@gmail.com 
+2025-08-17 18:35:59 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:35:59 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:36:00 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:36:00 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:36:01 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:36:01 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Aniket Singh 
+2025-08-17 18:36:01 [TestNG-test-UI Automation Test-1] WARN com.ui.listeners.TestListener loginExcelTest SKIPPED 
+2025-08-17 18:36:01 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:36:02 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:36:07 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text yuviyuvi338@gmail.com 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:36:09 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:36:10 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:36:10 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Aniket Singh 
+2025-08-17 18:36:10 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener loginExcelTest FAILED 
+2025-08-17 18:36:10 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener expected [Jatin Sharma] but found [Aniket Singh] 
+2025-08-17 18:36:10 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Capturing Screenshot for the failed tests 
+2025-08-17 18:36:11 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Attaching the Screenshot to the HTML File 
+2025-08-17 18:36:11 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:36:13 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:36:14 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:36:31 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:36:31 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:36:31 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:36:31 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:36:31 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text bakomam596@skrak.com 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text password 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:36:33 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:36:34 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:36:34 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Jatin Sharma 
+2025-08-17 18:36:34 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest PASSED 
+2025-08-17 18:36:34 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:36:35 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:36:40 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text yuviyuvi338@gmail.com 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:36:42 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:36:43 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:36:43 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Aniket Singh 
+2025-08-17 18:36:43 [TestNG-test-UI Automation Test-1] WARN com.ui.listeners.TestListener loginExcelTest SKIPPED 
+2025-08-17 18:36:43 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:36:45 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:36:52 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text yuviyuvi338@gmail.com 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:36:53 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:36:54 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Aniket Singh 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener loginExcelTest FAILED 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener expected [Jatin Sharma] but found [Aniket Singh] 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Capturing Screenshot for the failed tests 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Attaching the Screenshot to the HTML File 
+2025-08-17 18:36:55 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:36:57 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:37:02 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text aniket98979897@gmail.com 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:37:04 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:37:05 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:37:05 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Test Aniket 
+2025-08-17 18:37:05 [TestNG-test-UI Automation Test-1] WARN com.ui.listeners.TestListener loginExcelTest SKIPPED 
+2025-08-17 18:37:05 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Launching Browser for CHROME 
+2025-08-17 18:37:10 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Visiting the website http://www.automationpractice.pl  
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Maximizing the browser window 
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener loginExcelTest 
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener verify user is able to login with valid user details 
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener [e2e, sanity] 
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign')] 
+2025-08-17 18:37:15 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.HomePage Element Found and now performing Click 
+2025-08-17 18:37:16 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: email 
+2025-08-17 18:37:16 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text aniket98979897@gmail.com 
+2025-08-17 18:37:17 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.id: passwd 
+2025-08-17 18:37:17 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now enter text Dejavu@1996 
+2025-08-17 18:37:17 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Finding Element with the locatorBy.xpath: //button[@name='SubmitLogin'] 
+2025-08-17 18:37:17 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.LoginPage Element Found and now performing Click 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Finding Element with the locatorBy.xpath: //a[@title='View my customer account'] 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] INFO com.ui.pages.MyAccountPage Element Found and now returning the visibile Test Aniket 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener loginExcelTest FAILED 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] ERROR com.ui.listeners.TestListener expected [Jatin Sharma] but found [Test Aniket] 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Capturing Screenshot for the failed tests 
+2025-08-17 18:37:18 [TestNG-test-UI Automation Test-1] INFO com.ui.listeners.TestListener Attaching the Screenshot to the HTML File 
+2025-08-17 18:37:18 [main] INFO com.ui.listeners.TestListener Test Suite Completed 
